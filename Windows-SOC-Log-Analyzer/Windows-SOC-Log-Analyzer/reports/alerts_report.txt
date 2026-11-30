@@ -1,0 +1,20 @@
+WINDOWS SOC LOG ANALYZER - INVESTIGATION REPORT
+==========================================================
+Data source: CSV log file supplied to the analyzer
+Note: alerts are leads for investigation, not proof of compromise.
+
+Total events analyzed: 9
+Failed logons (4625): 7
+Successful logons (4624): 2
+Alerts generated: 1
+
+ALERT 1: HIGH
+----------------------------------------------------------
+Rule: BRUTE_FORCE_001
+Source IP: 203.0.113.25
+Target account: admin
+Failed attempts in window: 5
+Window: 2026-11-29 10:00:00 to 2026-11-29 10:04:00
+MITRE ATT&CK: T1110 - Brute Force
+Reason: 5 failed logons for account 'admin' from 203.0.113.25 within 10 minutes.
+
